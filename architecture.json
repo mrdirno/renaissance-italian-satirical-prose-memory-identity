@@ -1,0 +1,67 @@
+{
+  "book_id": "renaissance-italian-satirical-prose-memory-identity",
+  "title": "The Forger's Rehearsed Demise",
+  "tagline": "In a city that trades in memory, a master artist fakes his own death, only to discover that forging a new identity is the greatest counterfeit of all.",
+  "target_words": 65598,
+  "actual_words": 65598,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Artifice of Self",
+    "Memory as Currency",
+    "Performance and Identity",
+    "The Satire of Legacy"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Ink of a Ghost",
+      "words": 6559
+    },
+    {
+      "ch": 2,
+      "title": "A Name to Hammer Into Place",
+      "words": 6559
+    },
+    {
+      "ch": 3,
+      "title": "The Hive's Patient Tread",
+      "words": 6559
+    },
+    {
+      "ch": 4,
+      "title": "A Shroud of Humming Vine",
+      "words": 6559
+    },
+    {
+      "ch": 5,
+      "title": "Reflexes in a Borrowed Name",
+      "words": 6559
+    },
+    {
+      "ch": 6,
+      "title": "Cradling a Dead Seed",
+      "words": 6559
+    },
+    {
+      "ch": 7,
+      "title": "A Silence the Size of a Continent",
+      "words": 6559
+    },
+    {
+      "ch": 8,
+      "title": "The Resonant Skin of a Drum",
+      "words": 6559
+    },
+    {
+      "ch": 9,
+      "title": "A Pocket Woven From Theft",
+      "words": 6559
+    },
+    {
+      "ch": 10,
+      "title": "The Grunt Work of Becoming",
+      "words": 6559
+    }
+  ]
+}
